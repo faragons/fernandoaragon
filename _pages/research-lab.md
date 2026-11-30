@@ -16,6 +16,6 @@ author_profile: true
 
 <ul class="resources">
     <li><a href="https://sites.google.com/view/huiqiansong/home">Huiqian Song (Kyoto University)</a></li>
-  <li><a href="https://www.minoruhiga.com/">Minoru Higa (Universided de los Andes (Business) </a></li>
+  <li><a href="https://www.minoruhiga.com/">Minoru Higa (Universidad de los Andes (Business) </a></li>
   <li>Boyuan Wang (SFU Public Policy, instructor)</li>
 </ul>
