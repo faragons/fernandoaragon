@@ -14,10 +14,10 @@ author_profile: true
 
 
 <div class="entry">
-<h3> <a href="https://liyang0v0.github.io/ "> Yang Li  </h3>
+<h3> <a href="https://liyang0v0.github.io/ "> Yang Li </a> </h3>
 
 <div class="entry">
-<h3> <a href="https://www.linkedin.com/in/alexander-chaudhry/ "> Alex Chaudry </h3>
+<h3> <a href="https://www.linkedin.com/in/alexander-chaudhry/ "> Alex Chaudry</a> </h3>
     
 ## Alumni
 
