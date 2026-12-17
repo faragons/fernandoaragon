@@ -40,6 +40,7 @@ redirect_from:
 <p>I am a Professor of Economics at Simon Fraser University (Canada), where I joined the Department of Economics in 2010. I received my PhD from the London School of Economics.</p>
 <p>I am an applied economist working in development economics, environmental and resource economics, and political economy. My research uses data from Peru, Canada, Ghana, India and the United Kingdom to study how natural resources, institutions and public policy shape the lives of local communities. I am an Associate Editor of the <em>Journal of Development Economics</em>.</p>
 <p>Outside academia, I have advised the World Bank as a short-term consultant since 2015. Earlier, I worked as a consultant with Oxera in the UK and APOYO Consultoría in Peru, and as an economist in the Secretariat of Public Management of Peru's Office of the Prime Minister.</p>
+<p>At SFU I teach Development Economics (undergraduate and graduate), Development Economics and First Nations in Canada, Natural Resource Economics, Political Economy and Intermediate Microeconomics, and I supervise honours research projects. In 2024 I received the department's Lawrence Boland Outstanding Instructor Award.</p>
 <p>I am grateful to live and work on the ancestral lands of the Coast Salish peoples.</p>
 <p><a href="https://scholar.google.ca/citations?user=PqTDOgUAAAAJ&amp;hl=en">Google Scholar profile →</a></p>
 {% if s and s.citations %}
@@ -79,24 +80,49 @@ redirect_from:
 <span class="area__n">01</span>
 <h3 class="area__title">Natural resources &amp; local development</h3>
 <p class="area__text">The role of natural resources and institutions in local development.</p>
+<p class="area__label">Related papers</p>
+<ul class="area__papers">
+<li><a href="http://www.sfu.ca/~faragons/index/Research_files/mining.pdf">Natural resources and local communities: a Peruvian gold mine</a> <span class="area__yr">2013</span></li>
+<li><a href="https://doi.org/10.1016/j.resourpol.2023.104305">The long-term impact of the Peruvian mining canon</a> <span class="area__yr">2023</span></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0047272724001038">Job displacement costs of phasing out coal</a> <span class="area__yr">2024</span></li>
+<li><a href="https://doi.org/10.1016/j.labeco.2018.03.007">Resource shocks, employment and gender: UK coal</a> <span class="area__yr">2018</span></li>
+<li><a href="http://documents.worldbank.org/curated/en/2015/06/24738816/socioeconomic-impact-mining-local-communities-africa">Local impacts of resource abundance (World Bank)</a> <span class="area__yr">2015</span></li>
+</ul>
 </div>
 <div class="area">
 <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="20" cy="20" r="15"/><path d="M5 20 H35"/><path d="M20 5 C13 12 13 28 20 35 C27 28 27 12 20 5"/></svg>
 <span class="area__n">02</span>
 <h3 class="area__title">Indigenous economies</h3>
 <p class="area__text">Economic issues of Indigenous economies and communities.</p>
+<p class="area__label">Related papers</p>
+<ul class="area__papers">
+<li><a href="http://www.sfu.ca/~faragons/index/Research_files/final_JDE.pdf">Do better property rights improve local income? First Nations treaties</a> <span class="area__yr">2015</span></li>
+<li><a href="https://www.dropbox.com/s/uruxvw70bvf4ntl/lawful.pdf?dl=0">Property rights on First Nations reserve land</a> <span class="area__yr">2020</span></li>
+<li><a href="https://www.aeaweb.org/articles?id=10.1257/pandp.20211100">Custom elections and local policies in First Nations</a> <span class="area__yr">2021</span></li>
+</ul>
 </div>
 <div class="area">
 <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 35 V22 L12 26 V22 L20 26 V14 H26 V35 Z"/><path d="M23 10 C23 7 27 7 27 4"/><path d="M31 11 C31 8 35 8 35 5"/><path d="M10 31 H14 M17 31 H21"/></svg>
 <span class="area__n">03</span>
 <h3 class="area__title">Pollution</h3>
 <p class="area__text">The economic effects of pollution.</p>
+<p class="area__label">Related papers</p>
+<ul class="area__papers">
+<li><a href="https://onlinelibrary.wiley.com/doi/10.1111/ecoj.12244/abstract">Polluting industries and agricultural productivity: mining in Ghana</a> <span class="area__yr">2016</span></li>
+<li><a href="https://doi.org/10.1016/j.jeem.2017.02.008">Particulate matter and labour supply</a> <span class="area__yr">2017</span></li>
+</ul>
 </div>
 <div class="area">
 <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="12" r="5"/><path d="M13 3 V5 M4 12 H6 M20 12 H22 M6.6 5.6 L8 7 M19.4 5.6 L18 7"/><path d="M4 35 H36"/><path d="M27 35 V22"/><path d="M27 27 C22 27 20 23 20 20 C24 20 27 22 27 27"/><path d="M27 24 C27 19 30 16 35 16 C35 20 32 24 27 24"/></svg>
 <span class="area__n">04</span>
-<h3 class="area__title">Climate adaptation</h3>
-<p class="area__text">How rural households in less developed countries adapt to climate change.</p>
+<h3 class="area__title">Climate and agriculture</h3>
+<p class="area__text">How rural households in less developed countries adapt to climate change, and how productive their farms are.</p>
+<p class="area__label">Related papers</p>
+<ul class="area__papers">
+<li><a href="https://www.aeaweb.org/articles?id=10.1257/pol.20190316">Farmer responses to extreme heat</a> <span class="area__yr">2021</span></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0306919221001482">Are small farms really more productive?</a> <span class="area__yr">2022</span></li>
+<li><a href="https://doi.org/10.1016/j.foodpol.2024.102678">Misallocation in agriculture: plots vs farms</a> <span class="area__yr">2024</span></li>
+</ul>
 </div>
 </div>
 </div>
