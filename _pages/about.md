@@ -13,8 +13,8 @@ redirect_from:
 <section class="hc-hero">
 <div class="hc-wrap hc-hero__grid">
 <div class="hc-hero__text">
-<p class="hc-kicker">Economics · Simon Fraser University</p>
-<h1 class="hc-name"><span class="hc-name__first">Fernando M.</span> <span class="hc-name__last">Aragon</span></h1>
+<p class="hc-kicker">Professor of Economics · Simon Fraser University</p>
+<h1 class="hc-name"><span class="hc-name__first">Fernando M.</span> <span class="hc-name__last">Aragón</span></h1>
 <p class="hc-motto">I study how natural resources and institutions affect local communities.</p>
 <div class="hc-actions">
 <a class="hc-btn" href="#research">Explore research <span aria-hidden="true">↓</span></a>
@@ -32,12 +32,14 @@ redirect_from:
 <section class="hc-about">
 <div class="hc-wrap hc-about__grid">
 <figure class="hc-about__portrait">
-<img src="{{ site.baseurl }}/images/cedar/portrait.jpg" alt="Portrait of Fernando M. Aragon" width="600" height="800">
+<img src="{{ site.baseurl }}/images/cedar/portrait.jpg" alt="Portrait of Fernando M. Aragón" width="600" height="800">
 </figure>
 <div class="hc-about__text">
 <p class="eyebrow eyebrow--red">About</p>
 <h2 class="hc-h2">Background</h2>
-<p>I am a Professor of Economics at Simon Fraser University (Canada). I received my PhD from the London School of Economics and joined the Department of Economics at SFU in 2010.</p>
+<p>I am a Professor of Economics at Simon Fraser University (Canada), where I joined the Department of Economics in 2010. I received my PhD from the London School of Economics.</p>
+<p>I am an applied economist working in development economics, environmental and resource economics, and political economy. My research uses data from Peru, Canada, Ghana, India and the United Kingdom to study how natural resources, institutions and public policy shape the lives of local communities. I am an Associate Editor of the <em>Journal of Development Economics</em>.</p>
+<p>Outside academia, I have advised the World Bank as a short-term consultant since 2015. Earlier, I worked as a consultant with Oxera in the UK and APOYO Consultoría in Peru, and as an economist in the Secretariat of Public Management of Peru's Office of the Prime Minister.</p>
 <p>I am grateful to live and work on the ancestral lands of the Coast Salish peoples.</p>
 <p><a href="https://scholar.google.ca/citations?user=PqTDOgUAAAAJ&amp;hl=en">Google Scholar profile →</a></p>
 {% if s and s.citations %}

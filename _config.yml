@@ -9,9 +9,9 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "cedar"  # "cedar" (forest + Trujillo) or "formal" (previous look)
-title                    : "Fernando M. Aragon"
+title                    : "Fernando M. Aragón"
 title_separator          : "-"
-name                     : &name "Fernando M. Aragon"
+name                     : &name "Fernando M. Aragón"
 description              : &description "Fernando M. Aragon, Professor of Economics at Simon Fraser University. Research in development, environmental, and political economics."
 url                      : https://faragons.github.io
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -24,7 +24,7 @@ repository               : "faragons/fernandoaragon"
 author:
   # Biographic information
   avatar           : "cedar/portrait.jpg"
-  name             : "Fernando M. Aragon"
+  name             : "Fernando M. Aragón"
   pronouns         : # example: "she/her"  
   bio              : "Professor of Economics"
   location         : "Burnaby, BC, Canada"
