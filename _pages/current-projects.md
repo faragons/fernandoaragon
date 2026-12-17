@@ -62,14 +62,17 @@ author_profile: false
 
 <div class="entry">
 <h3>Lifetime Effects of Oil Development: Evidence from Western Canada</h3>
+<p>How does growing up and working near an oil boom shape people's lives over decades? This project follows the life histories of workers in Western Canada to trace how oil development affects earnings, careers, mobility and family outcomes, not just in the boom years but over the long run.</p>
  </div>
 
 <div class="entry">
-<h3> Forced to leave: the long-term economic impacts of wildfires in Canada</h3>
+<h3>Forced to leave: the long-term economic impacts of wildfires in Canada</h3>
+<p>Wildfire evacuations are becoming more frequent in Canada, but we know little about what happens to evacuees after the smoke clears. This project links records of evacuations and burned areas to Statistics Canada tax data to measure the long-term effects on income, employment and where people live.</p>
  </div>
 
 <div class="entry">
-<h3> Do Impact Benefit Agreements Improve Living Standards? Evidence from First Nations in Canada</h3>
+<h3>Do Impact Benefit Agreements Improve Living Standards? Evidence from First Nations in Canada</h3>
+<p>Impact Benefit Agreements are contracts between resource companies and First Nations that promise jobs, revenue and other benefits in exchange for support for a project. This project uses confidential census and administrative microdata to assess whether these agreements actually raise incomes and living standards in the communities that sign them.</p>
  </div>
  
 <div class="entry">
