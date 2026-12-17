@@ -70,80 +70,34 @@ redirect_from:
 </div>
 </section>
 
-<section class="hc-questions" id="research">
+<section class="hc-areas" id="research">
 <div class="hc-wrap">
 <p class="eyebrow">Research</p>
-<h2 class="hc-h2">Some questions I explore</h2>
-<div class="qa-grid">
-<div class="qa qa-cedar qa-w4">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">01</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
-<p class="qa__q">Do mines make nearby communities richer?</p>
+<h2 class="hc-h2">Areas of work</h2>
+<div class="areas">
+<div class="area">
+<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 34 L15 14 L21 22 L27 12 L37 34 Z"/><path d="M17 34 V27 H23 V34"/><path d="M27 12 L29 8"/></svg>
+<span class="area__n">01</span>
+<h3 class="area__title">Natural resources &amp; local development</h3>
+<p class="area__text">The role of natural resources and institutions in local development.</p>
 </div>
-<div class="qa qa-clay qa-w2">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">02</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
-<p class="qa__q">What happens to workers when the coal mines close?</p>
+<div class="area">
+<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="20" cy="20" r="15"/><path d="M5 20 H35"/><path d="M20 5 C13 12 13 28 20 35 C27 28 27 12 20 5"/></svg>
+<span class="area__n">02</span>
+<h3 class="area__title">Indigenous economies</h3>
+<p class="area__text">Economic issues of Indigenous economies and communities.</p>
 </div>
-<div class="qa qa-mist qa-w2">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">03</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
-<p class="qa__q">Does mining money sent to towns improve local services?</p>
+<div class="area">
+<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 35 V22 L12 26 V22 L20 26 V14 H26 V35 Z"/><path d="M23 10 C23 7 27 7 27 4"/><path d="M31 11 C31 8 35 8 35 5"/><path d="M10 31 H14 M17 31 H21"/></svg>
+<span class="area__n">03</span>
+<h3 class="area__title">Pollution</h3>
+<p class="area__text">The economic effects of pollution.</p>
 </div>
-<div class="qa qa-sea qa-w2">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">04</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18c3-3 3-15 0-18"/></svg>Indigenous economies</span></p>
-<p class="qa__q">Do secure property rights raise incomes in First Nations communities?</p>
-</div>
-<div class="qa qa-mist qa-w2">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">05</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18c3-3 3-15 0-18"/></svg>Indigenous economies</span></p>
-<p class="qa__q">Does it matter who writes the election rules?</p>
-</div>
-<div class="qa qa-mist qa-w3">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">06</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Environment</span></p>
-<p class="qa__q">How does air pollution affect the way people work?</p>
-</div>
-<div class="qa qa-cedar qa-w3">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">07</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Climate and agriculture</span></p>
-<p class="qa__q">How do farmers cope with extreme heat?</p>
-</div>
-<div class="qa qa-sea qa-w2">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">08</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Climate and agriculture</span></p>
-<p class="qa__q">Are small farms really more productive?</p>
-</div>
-<div class="qa qa-clay qa-w4">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">09</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16M6 10v8M10 10v8M14 10v8M18 10v8M3 21h18M12 3l9 5H3z"/></svg>Politics and institutions</span></p>
-<p class="qa__q">Does electronic voting reduce spoiled ballots?</p>
-</div>
-<div class="qa qa-cedar qa-w4">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">10</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
-<p class="qa__q">How does an oil boom shape a worker&rsquo;s whole life?</p>
-</div>
-<div class="qa qa-mist qa-w2">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">11</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Environment</span></p>
-<p class="qa__q">What happens to families after a wildfire forces them to leave?</p>
-</div>
-<div class="qa qa-sea qa-w3">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">12</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18c3-3 3-15 0-18"/></svg>Indigenous economies</span></p>
-<p class="qa__q">Do agreements with resource companies improve life in First Nations?</p>
-</div>
-<div class="qa qa-clay qa-w3">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">13</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18c3-3 3-15 0-18"/></svg>Indigenous economies</span></p>
-<p class="qa__q">Why do people living on reserve earn less?</p>
-</div>
-<div class="qa qa-cedar qa-w6">
-<span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">14</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Climate</span></p>
-<p class="qa__q">Can athletes adapt to running in extreme heat?</p>
+<div class="area">
+<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="12" r="5"/><path d="M13 3 V5 M4 12 H6 M20 12 H22 M6.6 5.6 L8 7 M19.4 5.6 L18 7"/><path d="M4 35 H36"/><path d="M27 35 V22"/><path d="M27 27 C22 27 20 23 20 20 C24 20 27 22 27 27"/><path d="M27 24 C27 19 30 16 35 16 C35 20 32 24 27 24"/></svg>
+<span class="area__n">04</span>
+<h3 class="area__title">Climate and agriculture</h3>
+<p class="area__text">How rural households in less developed countries adapt to climate change, and how productive their farms are.</p>
 </div>
 </div>
 </div>

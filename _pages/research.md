@@ -1,13 +1,16 @@
 ---
 layout: single
-title: "Current projects"
-permalink: /current-projects/
+title: "Research"
+permalink: /research/
 author_profile: false
+redirect_from:
+  - /publications/
+  - /current-projects/
 ---
 
+<nav class="rq-nav" aria-label="On this page"><a href="#current-projects">Current projects</a><a href="#publications">Publications</a></nav>
 
-
-
+<h2 id="current-projects">Current projects</h2>
 
 <div class="entry">
 <h3>Lifetime Effects of Oil Development: Evidence from Western Canada</h3>
@@ -34,3 +37,13 @@ author_profile: false
 <p class="entry__with">with Mahyar Rezazadeh</p>
 <p>Does adaptation mitigate the effects of extreme heat on human performance? We explore this question using a unique dataset of thousands of track races organized by the World Athletics Organization (WAO) worldwide. By combining race results with reanalysis data on local environmental conditions, we examine how extreme heat impacts runners’ speed and whether previous exposure to high temperatures reduces this effect.</p>
 <p><a href="https://www.dropbox.com/scl/fi/pefosfm98n1vp3dwvna28/runners-Jun2025.pdf?rlkey=bd6p5old71uzhw93fu9d2gu8y&amp;dl=0">Working paper</a></p>
+
+<h2 id="publications">Publications</h2>
+
+### Journal articles
+
+{% include pub-list.html items=site.data.publications.journal %}
+
+### Other publications
+
+{% include pub-list.html items=site.data.publications.other %}
