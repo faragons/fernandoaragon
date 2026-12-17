@@ -317,3 +317,11 @@ h2#projects, h2#publications { margin-top: 3rem; }
   .qa-w2, .qa-w3, .qa-w4 { grid-column: auto; }
   .qa { min-height: 150px; }
 }
+
+/* Home: "Some questions I explore" */
+.hc-questions { padding: 4.5rem 0 7rem; }
+.hc-questions .qa-grid { margin-top: 1.5rem; }
+.qa-w6 { grid-column: span 6; }
+.qa-w6 .qa__q { font-size: clamp(1.6rem, 2.6vw, 2.1rem); max-width: 24em; }
+.qa-w6 { min-height: 150px; }
+@media (max-width: 760px) { .qa-w6 { grid-column: auto; } }
