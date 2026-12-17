@@ -31,7 +31,10 @@ jobs:
           # the preview host does not serve folder/ as folder/index.html, so spell it out
           find . -name '*.html' -print0 | xargs -0 perl -pi -e 's{(href="(?:https://raw\.githack\.com)?/faragons/fernandoaragon/cedar-preview-build(?:/[^"#?]*)?/)"}{$1index.html"}g'
           # the preview host caches files for a few minutes; give each build's styles and images a fresh address
-          find . -name '*.html' -print0 | xargs -0 perl -pi -e 's{(/faragons/fernandoaragon/cedar-preview-build/(?:assets/css/main\.css|images/cedar/[a-z-]+\.svg))"}{$1?v='"${GITHUB_SHA::8}"'"}g'
+          V="${GITHUB_SHA::8}"
+          cp assets/css/main.css "assets/css/main-$V.css"
+          for f in images/cedar/*.svg; do cp "$f" "${f%.svg}-$V.svg"; done
+          find . -name '*.html' -print0 | xargs -0 perl -pi -e 's{(/faragons/fernandoaragon/cedar-preview-build/(?:assets/css/main|images/cedar/[a-z-]+))(\.css|\.svg)"}{$1-'"$V"'$2"}g'
           git init -q -b cedar-preview-build
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
