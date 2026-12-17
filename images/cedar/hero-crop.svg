@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="520 0 560 420" role="img" aria-labelledby="t">
+  <title id="t">Illustration: coastal mountains, a cedar forest and a river meeting the Pacific, with a reed boat from Huanchaco on the waves</title>
+  <defs>
+    <pattern id="ola" width="44" height="22" patternUnits="userSpaceOnUse">
+      <polyline points="0,20 0,15 8,15 8,10 16,10 16,5 24,5 24,1 38,1 38,13 31,13 31,7" fill="none" stroke="#D9C09A" stroke-width="2.5"/>
+      <line x1="0" y1="20" x2="44" y2="20" stroke="#D9C09A" stroke-width="2.5"/>
+    </pattern>
+  </defs>
+  <!-- sky -->
+  <rect width="1200" height="420" fill="#F4EEE3"/>
+  <!-- sun, with stepped rings like an adobe relief -->
+  <circle cx="905" cy="150" r="92" fill="#EADBC0"/>
+  <circle cx="905" cy="150" r="64" fill="#D9C09A"/>
+  <circle cx="905" cy="150" r="38" fill="#C98E5A"/>
+  <!-- seabirds -->
+  <g fill="none" stroke="#1B2420" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M700 110 q10 -9 20 0 q10 -9 20 0"/>
+    <path d="M752 84 q8 -7 16 0 q8 -7 16 0"/>
+    <path d="M660 140 q7 -6 14 0 q7 -6 14 0"/>
+  </g>
+  <!-- far mountains in fog -->
+  <path fill="#D5DDD6" d="M0 250 L90 190 L170 228 L300 120 L410 210 L520 150 L640 235 L760 165 L860 230 L980 175 L1090 225 L1200 185 V420 H0 Z"/>
+  <path fill="#F4EEE3" opacity="0.55" d="M0 232 C200 222 380 246 600 236 C820 226 1000 246 1200 232 V250 C1000 262 800 244 600 254 C380 264 200 240 0 250 Z"/>
+  <!-- middle hills -->
+  <path fill="#9FB09A" d="M0 292 L130 236 L250 274 L390 214 L520 282 L690 236 L840 290 L990 242 L1200 288 V420 H0 Z"/>
+  <!-- cedar forest -->
+  <path fill="#23423A" d="M0 345 L-10 321 L6 253 L22 321 L15 326 L31 280 L47 326 L40 330 L52 297 L64 330 L55 326 L72 278 L89 326 L81 331 L92 302 L104 331 L98 330 L112 299 L125 330 L122 324 L132 270 L141 324 L135 324 L151 267 L167 324 L159 324 L170 269 L182 324 L179 331 L196 304 L213 331 L210 330 L220 296 L229 330 L225 322 L234 259 L243 322 L237 326 L251 280 L265 326 L258 325 L270 275 L282 325 L278 326 L292 277 L305 326 L302 326 L312 279 L322 326 L314 327 L327 282 L340 327 L333 323 L343 263 L353 323 L348 322 L362 260 L376 322 L372 328 L389 290 L406 328 L403 325 L413 272 L423 325 L414 327 L424 283 L435 327 L432 327 L446 284 L459 327 L456 321 L465 254 L474 321 L466 329 L475 295 L484 329 L480 326 L490 278 L499 326 L493 327 L508 282 L523 327 L520 322 L532 259 L544 322 L536 328 L549 287 L562 328 L559 328 L572 287 L586 328 L583 322 L598 260 L614 322 L611 329 L622 293 L633 329 L625 332 L636 308 L646 332 L643 322 L659 257 L675 322 L669 323 L680 265 L692 323 L685 326 L697 280 L709 326 L702 323 L714 262 L726 323 L717 327 L728 282 L739 327 L731 331 L746 301 L761 331 L755 329 L770 295 L786 329 L783 321 L796 253 L809 321 L800 332 L814 307 L827 332 L823 327 L834 283 L846 327 L837 332 L848 306 L858 332 L854 326 L866 280 L878 326 L873 322 L882 259 L891 322 L884 321 L898 255 L912 321 L907 331 L922 304 L937 331 L934 329 L944 295 L954 329 L947 332 L960 308 L972 332 L965 327 L980 285 L994 327 L987 330 L1003 300 L1019 330 L1012 321 L1028 255 L1045 321 L1038 321 L1049 253 L1060 321 L1054 324 L1066 268 L1077 324 L1073 329 L1086 294 L1100 329 L1091 323 L1104 262 L1116 323 L1112 323 L1124 261 L1135 323 L1127 323 L1139 265 L1151 323 L1145 324 L1162 270 L1178 324 L1175 331 L1190 305 L1206 331 L1203 332 L1214 306 L1224 332 L1200 345 Z"/>
+  <!-- shore of adobe sand -->
+  <path fill="#D9C09A" d="M0 340 H1200 V368 H0 Z"/>
+  <!-- river winding to the sea -->
+  <path fill="#5E8C99" d="M372 340 C400 348 330 352 360 360 C380 366 330 368 345 372 L420 372 C410 366 450 362 430 356 C405 350 460 346 430 340 Z"/>
+  <!-- the ocean with a stepped-wave frieze -->
+  <rect y="368" width="1200" height="52" fill="#2C5D6B"/>
+  <rect y="396" width="1200" height="22" fill="url(#ola)" opacity="0.85"/>
+  <!-- caballito de totora (reed boat) with a fisher -->
+  <g transform="translate(-20 6)">
+    <path fill="#C9A26B" d="M760 378 Q840 392 915 376 Q948 362 962 330 L954 328 Q936 356 910 364 Q840 374 768 370 Z"/>
+    <path fill="none" stroke="#8A6A3E" stroke-width="2" d="M776 374 Q850 382 912 369 Q940 356 956 332 M790 376 Q850 386 915 373"/>
+    <circle cx="836" cy="330" r="7" fill="#1B2420"/>
+    <path fill="#1B2420" d="M830 338 H842 L846 372 H826 Z"/>
+    <line x1="812" y1="318" x2="868" y2="400" stroke="#1B2420" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

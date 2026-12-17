@@ -116,3 +116,81 @@ html[data-theme="dark"] .hero-art img { filter: brightness(0.85) saturate(0.9); 
 
 .cites { border-left: 0; border-top: 5px solid var(--cedar-adobe); border-radius: 4px; background: var(--formal-panel); }
 .cites__num { color: var(--global-base-color); }
+
+/* ==========================================================================
+   FULL-WIDTH HOME PAGE (layout: home-cedar)
+   ========================================================================== */
+.home-cedar { display: block; width: 100%; }
+.hc-wrap { max-width: 1200px; margin: 0 auto; padding: 0 2rem; box-sizing: border-box; }
+@media (max-width: 600px) { .hc-wrap { padding: 0 1.25rem; } }
+
+.hc-h2 {
+  font-family: $cedar-serif; font-weight: 400; font-size: 2.2rem; line-height: 1.15;
+  color: var(--global-base-color); margin: 0 0 0.6em;
+}
+.eyebrow--red { color: var(--cedar-accent); }
+
+/* Hero: headline and lead beside the illustration */
+.hc-hero { padding: 2.5rem 0 3.5rem; }
+.hc-hero__grid { display: flex; flex-wrap: wrap; gap: 3rem; align-items: center; }
+.hc-hero__text { flex: 1 1 26rem; min-width: 0; }
+.hc-hero__art { flex: 1 1 24rem; min-width: 0; margin: 0; }
+.hc-hero__art img { display: block; width: 100%; height: auto; border-radius: 4px; }
+html[data-theme="dark"] .hc-hero__art img { filter: brightness(0.85) saturate(0.9); }
+.hc-hero__title {
+  font-family: $cedar-serif; font-weight: 400;
+  font-size: clamp(2.3rem, 4.4vw, 3.9rem); line-height: 1.06;
+  color: var(--global-base-color); margin: 0 0 0.45em;
+}
+.hc-lead { font-size: 1.1rem; max-width: 34em; margin: 0 0 1.4em; }
+.home-cedar .btn-formal {
+  display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.4em;
+  background: var(--global-base-color); color: var(--global-bg-color);
+  border: 2px solid var(--global-base-color); border-radius: 4px;
+  font-weight: 600; font-size: 0.95rem; text-decoration: none;
+}
+.home-cedar .btn-formal--ghost { background: transparent; color: var(--global-base-color); }
+.home-cedar .btn-formal:hover { background: var(--cedar-accent); border-color: var(--cedar-accent); color: #fff; }
+
+/* Chan Chan stepped-wave band */
+.hc-band { height: 34px; background: var(--cedar-adobe) $cedar-wave repeat-x center / 44px 22px; }
+
+/* About + citations */
+.hc-about { padding: 4.5rem 0; }
+.hc-about__grid { display: flex; flex-wrap: wrap; gap: 3rem; align-items: flex-start; }
+.hc-about__text { flex: 999 1 28rem; min-width: 0; }
+.hc-about__text p { max-width: 36em; }
+.hc-about__cites { flex: 1 1 20rem; margin: 0; }
+
+/* Areas of work */
+.hc-areas { background: var(--formal-panel); padding: 4.5rem 0 5rem; }
+.hc-areas .areas { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 0; }
+.hc-areas .area { background: var(--global-bg-color); padding: 1.6rem; }
+.area h3.area__title { font-family: $cedar-sans; font-size: 1.12rem; letter-spacing: 0; margin: 0.25em 0 0; }
+.area__text { margin: 0.45em 0 0; font-size: 0.95rem; color: var(--global-text-color-light); }
+
+/* Contact, on the forest green that runs into the footer */
+.hc-contact {
+  position: relative;
+  margin-top: 64px;
+  padding: 3rem 0 1rem;
+  color: var(--cedar-footer-text);
+  background-color: var(--global-footer-bg-color);
+  background-image:
+    repeating-linear-gradient(45deg, rgba(233, 228, 216, 0.06) 0 2px, transparent 2px 26px),
+    repeating-linear-gradient(-45deg, rgba(233, 228, 216, 0.06) 0 2px, transparent 2px 26px);
+  &::before {
+    content: ""; position: absolute; left: 0; right: 0; top: -63px; height: 64px;
+    background: var(--global-footer-bg-color);
+    -webkit-mask: $cedar-ridge repeat-x left bottom / 320px 64px;
+            mask: $cedar-ridge repeat-x left bottom / 320px 64px;
+  }
+  a { color: var(--cedar-footer-text); }
+  p { margin: 0 0 0.8em; }
+  .contact__label { color: #D9C09A; margin-bottom: 0.2em !important; }
+}
+.hc-contact__grid { display: flex; flex-wrap: wrap; gap: 2rem 4rem; }
+.hc-contact__grid > div { flex: 1 1 18rem; }
+.hc-contact__title { font-family: $cedar-serif; font-weight: 400; font-size: 2rem; color: var(--cedar-footer-text); margin: 0 0 0.5em; }
+.home-cedar ~ .page__footer { margin-top: 0; }
+.home-cedar ~ .page__footer::before { display: none; }
