@@ -11,47 +11,47 @@ author_profile: false
 <div class="qa-grid">
 <div class="qa qa-cedar qa-w4">
 <span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">01</span><span class="qa__theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
+<p class="qa__meta"><span class="qa__n">01</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
 <p class="qa__q">Do mines make nearby communities richer?</p>
 </div>
 <div class="qa qa-clay qa-w2">
 <span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">02</span><span class="qa__theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
+<p class="qa__meta"><span class="qa__n">02</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
 <p class="qa__q">What happens to workers when the coal mines close?</p>
 </div>
 <div class="qa qa-mist qa-w2">
 <span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">03</span><span class="qa__theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
+<p class="qa__meta"><span class="qa__n">03</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21 L9 9 L13 15 L16 10 L22 21 Z"/></svg>Natural resources</span></p>
 <p class="qa__q">Does mining money sent to towns improve local services?</p>
 </div>
 <div class="qa qa-sea qa-w2">
 <span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">04</span><span class="qa__theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18c3-3 3-15 0-18"/></svg>Indigenous economies</span></p>
+<p class="qa__meta"><span class="qa__n">04</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18c3-3 3-15 0-18"/></svg>Indigenous economies</span></p>
 <p class="qa__q">Do secure property rights raise incomes in First Nations communities?</p>
 </div>
 <div class="qa qa-mist qa-w2">
 <span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">05</span><span class="qa__theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18c3-3 3-15 0-18"/></svg>Indigenous economies</span></p>
+<p class="qa__meta"><span class="qa__n">05</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3-3 15 0 18c3-3 3-15 0-18"/></svg>Indigenous economies</span></p>
 <p class="qa__q">Does it matter who writes the election rules?</p>
 </div>
 <div class="qa qa-mist qa-w3">
 <span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">06</span><span class="qa__theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Environment</span></p>
+<p class="qa__meta"><span class="qa__n">06</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Environment</span></p>
 <p class="qa__q">How does air pollution affect the way people work?</p>
 </div>
 <div class="qa qa-cedar qa-w3">
 <span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">07</span><span class="qa__theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Climate and agriculture</span></p>
+<p class="qa__meta"><span class="qa__n">07</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Climate and agriculture</span></p>
 <p class="qa__q">How do farmers cope with extreme heat?</p>
 </div>
 <div class="qa qa-sea qa-w2">
 <span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">08</span><span class="qa__theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Climate and agriculture</span></p>
+<p class="qa__meta"><span class="qa__n">08</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18c4-1 6-5 6-10M10 8c3 0 7 2 8 7M3 21h18"/></svg>Climate and agriculture</span></p>
 <p class="qa__q">Are small farms really more productive?</p>
 </div>
 <div class="qa qa-clay qa-w4">
 <span class="qa__mark" aria-hidden="true">?</span>
-<p class="qa__meta"><span class="qa__n">09</span><span class="qa__theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16M6 10v8M10 10v8M14 10v8M18 10v8M3 21h18M12 3l9 5H3z"/></svg>Politics and institutions</span></p>
+<p class="qa__meta"><span class="qa__n">09</span><span class="qa__theme"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16M6 10v8M10 10v8M14 10v8M18 10v8M3 21h18M12 3l9 5H3z"/></svg>Politics and institutions</span></p>
 <p class="qa__q">Does electronic voting reduce spoiled ballots?</p>
 </div>
 </div>
