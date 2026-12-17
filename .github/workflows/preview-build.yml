@@ -16,6 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Point the preview build at its preview address
+        run: |
+          sed -i 's|^url  *:.*|url                      : "https://raw.githack.com"|; s|^baseurl  *:.*|baseurl                  : "/faragons/fernandoaragon/cedar-preview-build"|' _config.yml
+          grep -E "^(url|baseurl) " _config.yml
       - uses: actions/jekyll-build-pages@v1
         with:
           source: ./
@@ -24,6 +28,8 @@ jobs:
         run: |
           cd _site
           sudo chown -R "$(id -u)" .
+          # the preview host does not serve folder/ as folder/index.html, so spell it out
+          find . -name '*.html' -print0 | xargs -0 perl -pi -e 's{(href="(?:https://raw\.githack\.com)?/faragons/fernandoaragon/cedar-preview-build(?:/[^"#?]*)?/)"}{$1index.html"}g'
           git init -q -b cedar-preview-build
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
