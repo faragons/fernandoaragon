@@ -37,13 +37,14 @@ redirect_from:
 <p class="entry__with">with Mahyar Rezazadeh</p>
 <p>Does adaptation mitigate the effects of extreme heat on human performance? We explore this question using a unique dataset of thousands of track races organized by the World Athletics Organization (WAO) worldwide. By combining race results with reanalysis data on local environmental conditions, we examine how extreme heat impacts runners’ speed and whether previous exposure to high temperatures reduces this effect.</p>
 <p><a href="https://www.dropbox.com/scl/fi/pefosfm98n1vp3dwvna28/runners-Jun2025.pdf?rlkey=bd6p5old71uzhw93fu9d2gu8y&amp;dl=0">Working paper</a></p>
+</div>
 
 <h2 id="publications">Publications</h2>
 
-### Journal articles
+<h3 class="rq-sub">Journal articles</h3>
 
 {% include pub-list.html items=site.data.publications.journal %}
 
-### Other publications
+<h3 class="rq-sub">Other publications</h3>
 
 {% include pub-list.html items=site.data.publications.other %}
