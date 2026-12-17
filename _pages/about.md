@@ -18,7 +18,7 @@ redirect_from:
 <p class="hc-motto">I study how natural resources and institutions affect local communities.</p>
 <div class="hc-actions">
 <a class="hc-btn" href="#research">Explore research <span aria-hidden="true">↓</span></a>
-<a class="hc-textlink" href="https://www.dropbox.com/s/ej31jr1ilo6gv2x/CV.doc?dl=1">Download CV <span aria-hidden="true">↗</span></a>
+<a class="hc-textlink" href="https://www.dropbox.com/scl/fi/xcvlamjhfrxecysxmligg/CV.docx?rlkey=7kvob0ovk2u2vblvilg70jb1a&amp;dl=1">Download CV <span aria-hidden="true">↗</span></a>
 </div>
 </div>
 <figure class="hc-hero__art">
