@@ -286,7 +286,10 @@ html[data-theme="dark"] .hc-about__portrait img { filter: brightness(0.9); }
 .rq__q { margin: 0 0 0.5em; font-family: $cedar-serif; font-size: 1.15rem; line-height: 1.3; color: var(--global-base-color); }
 .rq__a { margin: 0 0 0.7em; font-size: 0.92rem; line-height: 1.5; }
 .rq__links { margin: 0; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; }
-.rq-sub { font-family: $cedar-sans; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--global-text-color-light); margin: 1.5rem 0 0.5rem; }
+.page__content h3.rq-sub { font-family: $cedar-serif; font-size: 1.55rem; font-weight: 500; letter-spacing: 0; text-transform: none; line-height: 1.2; color: var(--global-base-color); margin: 2.6rem 0 1.1rem; padding: 0.55rem 0 0.55rem 0.9rem; border-left: 4px solid var(--cedar-accent); background: var(--formal-panel); }
+.page__content h3.rq-sub#topic-indigenous { border-left-color: var(--cedar-sea); }
+.page__content h3.rq-sub#topic-environment { border-left-color: var(--cedar-moss); }
+.page__content h3.rq-sub#topic-resources { border-left-color: var(--global-base-color); }
 h2#projects, h2#publications { margin-top: 3rem; }
 
 /* Current projects: "Questions I ask" infographic */
