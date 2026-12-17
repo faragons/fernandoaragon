@@ -9,12 +9,12 @@
 $cedar-serif : "Fraunces", Georgia, "Times New Roman", serif;
 $cedar-sans  : "Instrument Sans", -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 
-$cedar-wave  : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22'%3E%3Cpolyline points='0,20 0,15 8,15 8,10 16,10 16,5 24,5 24,1 38,1 38,13 31,13 31,7' fill='none' stroke='%23A6482C' stroke-width='2.5'/%3E%3Cline x1='0' y1='20' x2='44' y2='20' stroke='%23A6482C' stroke-width='2.5'/%3E%3C/svg%3E");
+$cedar-wave  : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22'%3E%3Cpolyline points='0,20 0,15 8,15 8,10 16,10 16,5 24,5 24,1 38,1 38,13 31,13 31,7' fill='none' stroke='%239C4A2F' stroke-width='2.5'/%3E%3Cline x1='0' y1='20' x2='44' y2='20' stroke='%239C4A2F' stroke-width='2.5'/%3E%3C/svg%3E");
 $cedar-ridge : url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40 L0 30 L8 12 L16 30 L14 28 L24 4 L34 28 L30 32 L38 18 L46 32 L44 30 L54 10 L64 30 L60 33 L68 20 L76 33 L74 29 L84 6 L94 29 L90 31 L98 16 L106 31 L104 28 L114 9 L124 28 L120 32 L128 21 L136 32 L134 29 L144 5 L154 29 L150 31 L158 15 L166 31 L164 28 L174 8 L184 28 L180 33 L188 22 L196 33 L194 29 L204 7 L214 29 L210 31 L218 14 L226 31 L224 30 L232 12 L240 30 L240 40 Z' fill='%23000'/%3E%3C/svg%3E");
 
 body {
   font-family: $cedar-sans;
-  padding-top: calc(#{$masthead-height} + 14px);
+  padding-top: calc(#{$masthead-height} + 10px);
   margin-bottom: 0 !important; /* footer now sits in the page flow */
 }
 
@@ -35,9 +35,11 @@ h1, h2, h3, h4, h5, h6,
 /* ---------- Header: stepped-wave band ---------- */
 .masthead { border-top: 0; border-bottom: 0; }
 .masthead::after {
-  height: 14px;
-  bottom: -14px;
-  background: var(--cedar-adobe) $cedar-wave repeat-x center / 28px 14px;
+  height: 10px;
+  bottom: -10px;
+  background: var(--global-bg-color) $cedar-wave repeat-x center / 20px 10px;
+  opacity: 0.55;
+  border-bottom: 1px solid var(--global-border-color);
 }
 .masthead__menu-item a { font-family: $cedar-sans; font-weight: 500; }
 .masthead__menu-item--lg a { font-family: $cedar-serif; font-weight: 600; color: var(--global-base-color); }
@@ -153,7 +155,7 @@ html[data-theme="dark"] .hc-hero__art img { filter: brightness(0.85) saturate(0.
 .home-cedar .btn-formal:hover { background: var(--cedar-accent); border-color: var(--cedar-accent); color: #fff; }
 
 /* Chan Chan stepped-wave band */
-.hc-band { height: 34px; background: var(--cedar-adobe) $cedar-wave repeat-x center / 44px 22px; }
+.hc-band { height: 16px; margin: 0 auto; max-width: 1200px; background: $cedar-wave repeat-x center / 32px 16px; opacity: 0.45; }
 
 /* About + citations */
 .hc-about { padding: 4.5rem 0; }
@@ -168,7 +170,7 @@ html[data-theme="dark"] .hc-about__portrait img { filter: brightness(0.9); }
 /* Areas of work */
 .hc-areas { background: var(--formal-panel); padding: 4.5rem 0 7rem; }
 .hc-areas .areas { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 0; }
-.hc-areas .area { background: var(--global-bg-color); padding: 1.6rem; }
+.hc-areas .area { background: var(--cedar-card); padding: 1.6rem; }
 .area h3.area__title { font-family: $cedar-sans; font-size: 1.12rem; letter-spacing: 0; margin: 0.25em 0 0; }
 .area__text { margin: 0.45em 0 0; font-size: 0.95rem; color: var(--global-text-color-light); }
 
@@ -190,7 +192,7 @@ html[data-theme="dark"] .hc-about__portrait img { filter: brightness(0.9); }
   }
   a { color: var(--cedar-footer-text); }
   p { margin: 0 0 0.8em; }
-  .contact__label { color: #D9C09A; margin-bottom: 0.2em !important; }
+  .contact__label { color: #B9C8C0; margin-bottom: 0.2em !important; }
 }
 .hc-contact__grid { display: flex; flex-wrap: wrap; gap: 2rem 4rem; }
 .hc-contact__grid > div { flex: 1 1 18rem; }
