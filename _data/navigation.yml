@@ -4,8 +4,10 @@ main:
     url: /
   - title: "CV"
     url: /cv/
-  - title: "Research"
-    url: /research/
+  - title: "Publications"
+    url: /publications/
+  - title: "Current projects"
+    url: /current-projects/
   - title: "Research lab"
     url: /research-lab/
   - title: "Support material"

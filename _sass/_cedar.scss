@@ -288,3 +288,32 @@ html[data-theme="dark"] .hc-about__portrait img { filter: brightness(0.9); }
 .rq__links { margin: 0; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; }
 .rq-sub { font-family: $cedar-sans; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--global-text-color-light); margin: 1.5rem 0 0.5rem; }
 h2#projects, h2#publications { margin-top: 3rem; }
+
+/* Current projects: "Questions I ask" infographic */
+.qa-wrap { margin: 0 0 3.5rem; }
+.qa-kicker { display: flex; align-items: center; gap: 0.8em; margin: 0 0 0.4rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--cedar-accent); }
+.qa-kicker::before { content: ""; width: 2.4rem; height: 1px; background: var(--cedar-accent); }
+.page__content h2.qa-title { margin: 0 0 1.4rem; font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.05; }
+.page__content h2.qa-title::after { display: none; }
+.qa-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+.qa { position: relative; overflow: hidden; min-height: 190px; padding: 1.2rem 1.3rem 1.3rem; display: flex; flex-direction: column; justify-content: space-between; }
+.qa-w2 { grid-column: span 2; } .qa-w3 { grid-column: span 3; } .qa-w4 { grid-column: span 4; }
+.qa-cedar { background: #1F3D35; color: #F4F6F3; }
+.qa-sea { background: #2E5A6B; color: #F4F6F3; }
+.qa-clay { background: #9C4A2F; color: #FBF4EE; }
+.qa-mist { background: var(--formal-panel); color: var(--global-text-color); }
+.qa__mark { position: absolute; right: -0.05em; bottom: -0.32em; font-family: $cedar-serif; font-style: italic; font-size: 11rem; line-height: 1; opacity: 0.12; pointer-events: none; }
+.qa-mist .qa__mark { color: var(--global-base-color); opacity: 0.09; }
+.qa__meta { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 1em; margin: 0 0 1.4rem; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85; }
+.qa__theme { display: inline-flex; align-items: center; gap: 0.5em; }
+.qa__theme svg { width: 16px; height: 16px; }
+.qa__n { font-family: $cedar-serif; font-size: 1.5rem; letter-spacing: 0; font-weight: 400; }
+.qa__q { position: relative; margin: 0; font-family: $cedar-serif; font-weight: 400; line-height: 1.15; font-size: 1.35rem; max-width: 18em; }
+.qa-w4 .qa__q { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
+.qa-w3 .qa__q { font-size: 1.55rem; }
+.page__content h2.qa-projects { margin-top: 0; }
+@media (max-width: 760px) {
+  .qa-grid { grid-template-columns: 1fr; }
+  .qa-w2, .qa-w3, .qa-w4 { grid-column: auto; }
+  .qa { min-height: 150px; }
+}
