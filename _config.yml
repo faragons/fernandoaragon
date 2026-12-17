@@ -23,7 +23,7 @@ repository               : "faragons/fernandoaragon"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "cedar/portrait-bw.jpg"
+  avatar           : "cedar/portrait.jpg"
   name             : "Fernando M. Aragon"
   pronouns         : # example: "she/her"  
   bio              : "Professor of Economics"

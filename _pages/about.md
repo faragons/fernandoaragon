@@ -32,7 +32,7 @@ redirect_from:
 <section class="hc-about">
 <div class="hc-wrap hc-about__grid">
 <figure class="hc-about__portrait">
-<img src="{{ site.baseurl }}/images/cedar/portrait-bw.jpg" alt="Portrait of Fernando M. Aragon" width="600" height="800">
+<img src="{{ site.baseurl }}/images/cedar/portrait.jpg" alt="Portrait of Fernando M. Aragon" width="600" height="800">
 </figure>
 <div class="hc-about__text">
 <p class="eyebrow eyebrow--red">About</p>
