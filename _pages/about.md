@@ -15,7 +15,7 @@ redirect_from:
 <div class="hc-hero__text">
 <p class="hc-kicker">Professor of Economics · Simon Fraser University</p>
 <h1 class="hc-name"><span class="hc-name__first">Fernando M.</span> <span class="hc-name__last">Aragón</span></h1>
-<p class="hc-motto">I study how natural resources and institutions affect local communities.</p>
+<p class="hc-motto">I study how natural resources, institutions and policies affect local communities.</p>
 <div class="hc-actions">
 <a class="hc-btn" href="#research">Explore research <span aria-hidden="true">↓</span></a>
 <a class="hc-textlink" href="https://www.dropbox.com/scl/fi/xcvlamjhfrxecysxmligg/CV.docx?rlkey=7kvob0ovk2u2vblvilg70jb1a&amp;dl=1">Download CV <span aria-hidden="true">↗</span></a>
