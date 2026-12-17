@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write   # pushes the built pages to the cedar-preview-build branch
 
 jobs:
   build:
@@ -20,8 +20,13 @@ jobs:
         with:
           source: ./
           destination: ./_site
-      - uses: actions/upload-artifact@v4
-        with:
-          name: site-preview
-          path: _site
-          retention-days: 7
+      - name: Save the built pages to the cedar-preview-build branch
+        run: |
+          cd _site
+          sudo chown -R "$(id -u)" .
+          git init -q -b cedar-preview-build
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Preview build of ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" cedar-preview-build
