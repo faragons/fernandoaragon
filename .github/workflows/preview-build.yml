@@ -33,8 +33,8 @@ jobs:
           # the preview host caches files for a few minutes; give each build's styles and images a fresh address
           V="${GITHUB_SHA::8}"
           cp assets/css/main.css "assets/css/main-$V.css"
-          for f in images/cedar/*.svg; do cp "$f" "${f%.svg}-$V.svg"; done
-          find . -name '*.html' -print0 | xargs -0 perl -pi -e 's{(/faragons/fernandoaragon/cedar-preview-build/(?:assets/css/main|images/cedar/[a-z-]+))(\.css|\.svg)"}{$1-'"$V"'$2"}g'
+          for f in images/cedar/*.svg images/cedar/*.jpg; do cp "$f" "${f%.*}-$V.${f##*.}"; done
+          find . -name '*.html' -print0 | xargs -0 perl -pi -e 's{(/faragons/fernandoaragon/cedar-preview-build/(?:assets/css/main|images/cedar/[a-z-]+))(\.css|\.svg|\.jpg)"}{$1-'"$V"'$2"}g'
           git init -q -b cedar-preview-build
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
