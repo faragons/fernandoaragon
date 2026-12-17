@@ -2,7 +2,7 @@
 layout: single
 title: "Current projects"
 permalink: /current-projects/
-author_profile: true
+author_profile: false
 ---
 
 <div class="entry">

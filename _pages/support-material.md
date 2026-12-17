@@ -2,7 +2,7 @@
 layout: single
 title: "Support material"
 permalink: /support-material/
-author_profile: true
+author_profile: false
 ---
 
 ## How to present an economic paper

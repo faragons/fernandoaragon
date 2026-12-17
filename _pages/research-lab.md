@@ -2,7 +2,7 @@
 layout: single
 title: "Research lab"
 permalink: /research-lab/
-author_profile: true
+author_profile: false
 ---
 
 ## Current RAs / PhD students

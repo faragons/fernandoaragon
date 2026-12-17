@@ -200,3 +200,14 @@ html[data-theme="dark"] .hc-about__portrait img { filter: brightness(0.9); }
 .home-cedar ~ .page__footer { margin-top: 0; }
 .home-cedar ~ .page__footer footer { max-width: 1200px; padding: 1rem 2rem 1.5rem; box-sizing: border-box; }
 .home-cedar ~ .page__footer::before { display: none; }
+
+/* Inner pages without the sidebar: one centred reading column */
+#main > article.page:first-child {
+  float: none;
+  width: 100%;
+  max-width: 54rem;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 0;
+  box-sizing: border-box;
+}
+@media (max-width: 600px) { #main > article.page:first-child { padding: 1rem 1.25rem 0; } }
