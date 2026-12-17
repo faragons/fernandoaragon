@@ -42,27 +42,27 @@ redirect_from:
 
 <p class="rq-note">Papers that span several topics appear under each one. For the full list with plain-English summaries, see <a href="{{ site.baseurl }}/publications/">Publications</a>.</p>
 
-<h3 class="rq-sub">Natural resources &amp; local development</h3>
+<h3 class="rq-sub" id="topic-resources">Natural resources &amp; local development</h3>
 
 {% include pub-topic.html topic="resources" %}
 
-<h3 class="rq-sub">Indigenous economies</h3>
+<h3 class="rq-sub" id="topic-indigenous">Indigenous economies</h3>
 
 {% include pub-topic.html topic="indigenous" %}
 
-<h3 class="rq-sub">Pollution &amp; environment</h3>
+<h3 class="rq-sub" id="topic-environment">Pollution &amp; environment</h3>
 
 {% include pub-topic.html topic="environment" %}
 
-<h3 class="rq-sub">Climate &amp; agriculture</h3>
+<h3 class="rq-sub" id="topic-agriculture">Climate &amp; agriculture</h3>
 
 {% include pub-topic.html topic="agriculture" %}
 
-<h3 class="rq-sub">Political economy &amp; institutions</h3>
+<h3 class="rq-sub" id="topic-politics">Political economy &amp; institutions</h3>
 
 {% include pub-topic.html topic="politics" %}
 
-<h3 class="rq-sub">Households, labour &amp; finance</h3>
+<h3 class="rq-sub" id="topic-households">Households, labour &amp; finance</h3>
 
 {% include pub-topic.html topic="households" %}
 
