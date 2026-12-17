@@ -1,0 +1,4 @@
+{%- assign all = site.data.publications.journal | concat: site.data.publications.other -%}
+{%- assign items = "" | split: "" -%}
+{%- for p in all -%}{%- assign t = p.topics | split: " " -%}{%- if t contains include.topic -%}{%- assign items = items | push: p -%}{%- endif -%}{%- endfor -%}
+{% include pub-list.html items=items compact=true %}

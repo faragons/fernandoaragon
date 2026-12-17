@@ -6,6 +6,8 @@ main:
     url: /cv/
   - title: "Research"
     url: /research/
+  - title: "Publications"
+    url: /publications/
   - title: "Research lab"
     url: /research-lab/
   - title: "Support material"

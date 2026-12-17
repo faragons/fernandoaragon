@@ -325,3 +325,8 @@ h2#projects, h2#publications { margin-top: 3rem; }
 .qa-w6 .qa__q { font-size: clamp(1.6rem, 2.6vw, 2.1rem); max-width: 24em; }
 .qa-w6 { min-height: 150px; }
 @media (max-width: 760px) { .qa-w6 { grid-column: auto; } }
+
+/* Research page: compact topic lists */
+.pubs--compact li { grid-template-columns: 1fr; }
+.pubs--compact li > div { grid-column: 1 / -1; }
+.rq-note { font-size: 0.9rem; color: var(--global-text-color-light); }

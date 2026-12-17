@@ -4,6 +4,7 @@
 
 journal:
   - n: 22
+    topics: "politics"
     title: "Electronic voting and invalid votes: evidence from a natural experiment in Peru"
     summary: "When parts of Peru switched from paper ballots to electronic voting, the share of spoiled (invalid) ballots fell by almost two-thirds. The drop came from fewer voter mistakes rather than less protest voting, and turnout and vote shares barely changed."
     venue: "Public Choice"
@@ -13,6 +14,7 @@ journal:
       - { label: "paper", url: "https://rdcu.be/eBZhE" }
 
   - n: 21
+    topics: "agriculture"
     title: "Assessing misallocation in agriculture: plots vs farms"
     summary: "Studies of whether land and inputs are poorly allocated across farms often use plot-level data. Using farm data from Uganda, we show that plot-level data greatly overstate the problem compared with whole-farm data, partly because plot-level measures are noisier."
     venue: "Food Policy"
@@ -23,6 +25,7 @@ journal:
       - { label: "replication package", url: "https://doi.org/10.7910/DVN/JMGZ5D" }
 
   - n: 20
+    topics: "households"
     title: "COVID-19 and economic preferences: evidence from a panel of cab drivers"
     summary: "We surveyed taxi drivers in Lima before COVID-19 and again about a year into the pandemic. Afterwards they were more willing to take risks and more patient: older drivers became more risk-taking, younger ones more patient."
     venue: "Journal of Behavioral and Experimental Economics"
@@ -33,6 +36,7 @@ journal:
       - { label: "replication package", url: "https://doi.org/10.7910/DVN/AVP8NK" }
 
   - n: 19
+    topics: "resources"
     title: "Job displacement costs of phasing out coal"
     summary: "What does phasing out coal cost the miners who lose their jobs? Using the collapse of the UK coal industry, we find displaced miners' earnings fell by 80 to 90% a year after job loss and stayed depressed fifteen years later, a total loss of four to six times their earlier annual pay."
     venue: "Journal of Public Economics"
@@ -42,6 +46,7 @@ journal:
       - { label: "paper", url: "https://www.sciencedirect.com/science/article/pii/S0047272724001038" }
 
   - n: 18
+    topics: "resources politics"
     title: "The long-term impact of a resource-based fiscal windfall: evidence from the Peruvian canon"
     summary: "Peru's canon sends part of mining tax revenue to local municipalities. Over the long run these windfalls greatly expanded municipal budgets, staff and equipment, but we find no clear improvement in access to public services, poverty or inequality."
     venue: "Resources Policy"
@@ -52,6 +57,7 @@ journal:
       - { label: "replication package", url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/3PQG7A" }
 
   - n: 17
+    topics: "households"
     title: "The persistent effects of COVID-19 on labor outcomes: evidence from Peru"
     summary: "Using monthly labour data from Lima, we follow workers from 2019 to mid-2021. The pandemic's first hit to work was dramatic; it eased over time but did not go away, and by mid-2021 hours worked and labour income were still almost 20% lower."
     venue: "Applied Economics Letters"
@@ -63,6 +69,7 @@ journal:
       - { label: "online appendix", url: "https://www.dropbox.com/s/c11i541036c4lny/online%20appendix%20RR.pdf?dl=0" }
 
   - n: 16
+    topics: "agriculture"
     title: "Are small farms really more productive than large farms?"
     summary: "Small farms often produce more per hectare, which is usually read as small farms being more productive. With data from Uganda, and similar results for Peru, Tanzania and Bangladesh, we show that output per hectare is misleading: once market distortions and returns to scale are considered, larger farms turn out to be more productive."
     venue: "Food Policy"
@@ -72,6 +79,7 @@ journal:
       - { label: "paper", url: "https://www.sciencedirect.com/science/article/pii/S0306919221001482" }
 
   - n: 15
+    topics: "indigenous politics"
     title: "Custom Elections and Local Policies: the Case of Canada's First Nations"
     summary: "Many First Nations in Canada have replaced Indian Act election rules with community-designed codes, for example with longer terms and appeal bodies. Bands with custom codes pay their chiefs less, spend more on education and training, and have better waste-water services, consistent with more accountability and less short-term thinking."
     venue: "AEA Papers & Proceedings"
@@ -83,6 +91,7 @@ journal:
       - { label: "online appendix", url: "https://www.dropbox.com/s/13dbvyujcc9mwdg/onlineappendix_aragon.pdf?dl=0" }
 
   - n: 14
+    topics: "agriculture environment"
     title: "Climate Change and Agriculture: Farmer Responses to Extreme Heat"
     summary: "How do subsistence farmers in Peru cope with extreme heat? Hot spells lower farm productivity, and farmers respond by planting more land and changing their crop mix to protect their harvest. Ignoring these responses misstates the likely costs of climate change."
     venue: "American Economic Journal: Economic Policy"
@@ -94,6 +103,7 @@ journal:
       - { label: "VoxDev blog", url: "https://voxdev.org/topic/agriculture/how-do-farmers-cope-extreme-heat" }
 
   - n: 13
+    topics: "politics"
     title: "National or sub-national parties: Does party geographic scope matter?"
     summary: "In much of Latin America, local elections are increasingly won by regional or local parties rather than national ones. Comparing Peruvian towns where each kind of party narrowly won, we find a party's geographic reach makes little difference to local policy outcomes."
     venue: "Journal of Development Economics"
@@ -103,6 +113,7 @@ journal:
       - { label: "working paper", url: "https://www.dropbox.com/s/kkqtaj5sf8rs2v6/national-parties-national.pdf?dl=0" }
 
   - n: 12
+    topics: "households"
     title: "Credit lines in microcredit: Short-term evidence from a randomized controlled trial in India"
     summary: "We tested a more flexible microloan with street vendors in India: a credit line they could draw on and repay as needed, instead of a fixed loan. Vendors with the credit line earned about 7% more in gross profits, rising to about 15% after 18 weeks, partly by switching to more profitable goods."
     venue: "Journal of Development Economics"
@@ -114,6 +125,7 @@ journal:
       - { label: "replication package", url: "https://doi.org/10.7910/DVN/TPRICR" }
 
   - n: 11
+    topics: "households"
     title: "Property rights and risk aversion: Evidence from a titling program"
     summary: "Wars and disasters are known to change how people feel about risk. We show that a public policy can too: Peru's large property-titling program made households less risk averse, an effect that was sizable, lasting and linked to more secure tenure."
     venue: "World Development"
@@ -124,6 +136,7 @@ journal:
       - { label: "working paper", url: "https://www.dropbox.com/s/eqztgzcsyegw5xd/Property_Rights_and_Risk_Aversion.pdf?dl=0" }
 
   - n: 10
+    topics: "politics"
     title: "Better the Devil You Know? Re-elected Politicians and Policy Outcomes Under no Term Limits"
     summary: "Do re-elected mayors govern better? In Peruvian municipalities without term limits, having a re-elected mayor makes little difference to policy outcomes, mainly because new mayors learn the job quickly. This weakens the argument that term limits waste experienced politicians."
     venue: "Public Choice"
@@ -135,6 +148,7 @@ journal:
       - { label: "online appendix", url: "https://static-content.springer.com/esm/art%3A10.1007%2Fs11127-019-00665-9/MediaObjects/11127_2019_665_MOESM1_ESM.pdf" }
 
   - n: 9
+    topics: "indigenous"
     title: "Property rights on First Nations’ reserve land"
     summary: "Some First Nations reserves use land regimes that give individuals secure, transferable rights to reserve land. These are linked to more home ownership, better housing and more band spending, but not to higher Aboriginal household income or employment; instead they bring in more non-Aboriginal residents."
     venue: "Canadian Journal of Economics"
@@ -144,6 +158,7 @@ journal:
       - { label: "paper", url: "https://www.dropbox.com/s/uruxvw70bvf4ntl/lawful.pdf?dl=0" }
 
   - n: 8
+    topics: "resources"
     title: "Resource shocks, employment, and gender: evidence from the collapse of the UK coal industry"
     summary: "When UK coal mines closed, the effects on local jobs differed by gender: men gained jobs in manufacturing and services while women lost them, and population and wages fell. These effects lasted more than 20 years."
     venue: "Labour Economics"
@@ -153,6 +168,7 @@ journal:
       - { label: "paper", url: "https://doi.org/10.1016/j.labeco.2018.03.007" }
 
   - n: 7
+    topics: "environment"
     title: "Particulate matter and labor supply: the role of caregiving and non-linearities"
     summary: "How does air pollution affect work? In Lima, moderate levels of fine particle pollution reduce hours worked, mainly in households with young children or elderly relatives, likely because people stay home to care for them. At the highest pollution levels, all households work less."
     venue: "Journal of Environmental Economics and Management"
@@ -162,6 +178,7 @@ journal:
       - { label: "paper", url: "https://doi.org/10.1016/j.jeem.2017.02.008" }
 
   - n: 6
+    topics: "resources environment agriculture"
     title: "Polluting Industries and Agricultural Productivity: Evidence from Mining in Ghana"
     summary: "Do polluting industries hurt nearby farmers? Around large gold mines in Ghana, agricultural productivity fell by almost 40%, alongside more air pollution and rural poverty: a hidden cost of mining for farming communities."
     venue: "Economic Journal"
@@ -172,6 +189,7 @@ journal:
       - { label: "online appendix", url: "http://www.sfu.ca/~faragons/index/Research_files/ghana_online_appendix.pdf" }
 
   - n: 5
+    topics: "indigenous"
     title: "Do better property rights improve local income?: Evidence from First Nations‘ treaties"
     summary: "Modern treaties clarify who owns land and resources near First Nations communities in Canada. They raised real household incomes, mainly through employment, with similar gains in nearby communities off reserve, suggesting better property rights can lift the whole local economy."
     venue: "Journal of Development Economics"
@@ -182,6 +200,7 @@ journal:
       - { label: "policy e-brief", url: "https://www.cdhowe.org/sites/default/files/attachments/research_papers/mixed/e-brief_218_0.pdf" }
 
   - n: 4
+    topics: "politics"
     title: "Why do Parties Use Primaries?: Political Selection vs. Candidate Incentives?"
     summary: "Why do parties choose candidates through primaries? Using Latin American presidential primaries, the evidence points mainly to stronger competition and incentives among candidates, rather than to picking better candidates."
     venue: "Public Choice"
@@ -191,6 +210,7 @@ journal:
       - { label: "online appendix", url: "http://www.sfu.ca/~faragons/index/Research_files/primaries_onlineappendix.pdf" }
 
   - n: 3
+    topics: "resources environment"
     title: "Natural Resources and Local Communities: Evidence from a Peruvian Gold Mine"
     summary: "Yanacocha, a large gold mine in Cajamarca in northern Peru, raised real incomes of nearby households as it bought more local goods and services. The gains reached unskilled workers outside mining but were limited to the mine's supply area, showing that mines linked to local suppliers can benefit local economies."
     venue: "American Economic Journal: Economic Policy"
@@ -201,6 +221,7 @@ journal:
       - { label: "online appendix", url: "http://www.sfu.ca/~faragons/index/Research_files/mining_onlineappendix.pdf" }
 
   - n: 2
+    topics: "politics"
     title: "Local Spending, Transfers and Costly Tax Collection"
     summary: "Why do grants from central government raise local spending more than an equal rise in local income (the flypaper effect)? In Peruvian municipalities, grants boost spending more where local taxes are costly to collect, suggesting costly tax collection is part of the answer."
     venue: "National Tax Journal"
@@ -210,6 +231,7 @@ journal:
       - { label: "online appendix", url: "http://www.sfu.ca/~faragons/index/Research_files/costly_taxation_appendix.pdf" }
 
   - n: 1
+    topics: "politics"
     title: "Candidate Nomination Procedures and Quality of Government"
     summary: "Do party primaries lead to better government? Across Latin American countries, the quality of government is higher under presidents nominated in primaries, mostly because primaries increase competition and candidates' incentives before the election."
     venue: "B.E. Journal of Economic Analysis and Policy (contributions)"
@@ -219,6 +241,7 @@ journal:
 
 other:
   - n: 2
+    topics: "resources"
     title: "The Local Economic Impacts of Resource Abundance: What Have We Learned?"
     summary: "A review of what research has learned about how mining and other resource booms affect local communities, beyond the national resource curse. Market links and local spillovers matter, and the chapter discusses fiscal decentralization and open questions."
     venue: "Chapter 2 in “Socioeconomic Impact of Mining on Local Communities in Africa”"
@@ -230,6 +253,7 @@ other:
       - { label: "link to book", url: "https://openknowledge.worldbank.org/bitstream/handle/10986/26110/9781464808197.pdf" }
 
   - n: 1
+    topics: "politics"
     title: "Local Governments’ Technical Capacity and Performance: Evidence from Peruvian Municipalities"
     summary: "When Peruvian municipalities received a large windfall of central transfers, many could not spend it in the short run, mainly for lack of project management and administrative skills; mayors' experience also mattered. The results offer lessons for training programs."
     venue: "Perspectivas"

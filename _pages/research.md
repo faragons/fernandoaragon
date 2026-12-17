@@ -4,11 +4,10 @@ title: "Research"
 permalink: /research/
 author_profile: false
 redirect_from:
-  - /publications/
   - /current-projects/
 ---
 
-<nav class="rq-nav" aria-label="On this page"><a href="#current-projects">Current projects</a><a href="#publications">Publications</a></nav>
+<nav class="rq-nav" aria-label="On this page"><a href="#current-projects">Current projects</a><a href="#publications">Publications by topic</a></nav>
 
 <h2 id="current-projects">Current projects</h2>
 
@@ -39,12 +38,31 @@ redirect_from:
 <p><a href="https://www.dropbox.com/scl/fi/pefosfm98n1vp3dwvna28/runners-Jun2025.pdf?rlkey=bd6p5old71uzhw93fu9d2gu8y&amp;dl=0">Working paper</a></p>
 </div>
 
-<h2 id="publications">Publications</h2>
+<h2 id="publications">Publications by topic</h2>
 
-<h3 class="rq-sub">Journal articles</h3>
+<p class="rq-note">Papers that span several topics appear under each one. For the full list with plain-English summaries, see <a href="{{ site.baseurl }}/publications/">Publications</a>.</p>
 
-{% include pub-list.html items=site.data.publications.journal %}
+<h3 class="rq-sub">Natural resources &amp; local development</h3>
 
-<h3 class="rq-sub">Other publications</h3>
+{% include pub-topic.html topic="resources" %}
 
-{% include pub-list.html items=site.data.publications.other %}
+<h3 class="rq-sub">Indigenous economies</h3>
+
+{% include pub-topic.html topic="indigenous" %}
+
+<h3 class="rq-sub">Pollution &amp; environment</h3>
+
+{% include pub-topic.html topic="environment" %}
+
+<h3 class="rq-sub">Climate &amp; agriculture</h3>
+
+{% include pub-topic.html topic="agriculture" %}
+
+<h3 class="rq-sub">Political economy &amp; institutions</h3>
+
+{% include pub-topic.html topic="politics" %}
+
+<h3 class="rq-sub">Households, labour &amp; finance</h3>
+
+{% include pub-topic.html topic="households" %}
+
