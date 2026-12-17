@@ -233,3 +233,34 @@ html[data-theme="dark"] .hc-about__portrait img { filter: brightness(0.9); }
 .cv-embed { margin: 0.5rem 0 0.75rem; border: 1px solid var(--global-border-color); border-radius: 4px; overflow: hidden; background: #fff; }
 .cv-embed iframe { display: block; width: 100%; height: 85vh; min-height: 640px; border: 0; }
 .cv-embed__note { font-size: 0.85em; color: var(--global-text-color-light); }
+
+/* Home hero: name as the headline, motto beneath */
+.hc-kicker {
+  display: flex; align-items: center; gap: 0.9em; margin: 0 0 1.4rem;
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--global-text-color);
+}
+.hc-kicker::before { content: ""; width: 2.6rem; height: 1px; background: var(--cedar-accent); }
+.hc-name {
+  margin: 0 0 1.4rem; font-family: $cedar-serif; font-weight: 400;
+  font-size: clamp(3rem, 6.4vw, 5.4rem); line-height: 0.98; letter-spacing: -0.02em;
+}
+.hc-name__first { display: block; color: var(--global-text-color); }
+.hc-name__last { display: block; font-style: italic; font-weight: 400; color: var(--cedar-accent); }
+.hc-motto {
+  margin: 0 0 2rem; max-width: 22em; font-family: $cedar-serif; font-weight: 400;
+  font-size: clamp(1.25rem, 2vw, 1.55rem); line-height: 1.4; color: var(--global-text-color-light);
+}
+.hc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem 2rem; }
+.hc-btn {
+  display: inline-flex; align-items: center; gap: 2.2em; min-height: 52px; padding: 0 1.6em;
+  background: var(--global-text-color); color: var(--global-bg-color) !important; text-decoration: none;
+  font-size: 0.82rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+}
+.hc-btn:hover { background: var(--cedar-accent); }
+.hc-textlink {
+  display: inline-flex; align-items: center; gap: 0.5em; min-height: 44px; padding-bottom: 2px;
+  color: var(--global-text-color) !important; text-decoration: none; border-bottom: 2px solid var(--global-text-color);
+  font-size: 0.82rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+}
+.hc-textlink:hover { color: var(--cedar-accent) !important; border-color: var(--cedar-accent); }

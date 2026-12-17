@@ -13,12 +13,12 @@ redirect_from:
 <section class="hc-hero">
 <div class="hc-wrap hc-hero__grid">
 <div class="hc-hero__text">
-<p class="eyebrow">Professor of Economics · Simon Fraser University</p>
-<h1 class="hc-hero__title">Resources, institutions and how they shape local communities</h1>
-<p class="hc-lead">My research is in development, environmental and political economics. My work is applied and explores the role of natural resources and institutions in local development, the economic effects of pollution, and adaptation to climate change, especially of rural households in less developed countries.</p>
-<div class="link-row">
-<a class="btn-formal" href="{{ site.baseurl }}/publications/">Read the research</a>
-<a class="btn-formal btn-formal--ghost" href="https://www.dropbox.com/s/ej31jr1ilo6gv2x/CV.doc?dl=0">Download CV</a>
+<p class="hc-kicker">Economics · Simon Fraser University</p>
+<h1 class="hc-name"><span class="hc-name__first">Fernando M.</span> <span class="hc-name__last">Aragon</span></h1>
+<p class="hc-motto">I study how natural resources and institutions affect local communities.</p>
+<div class="hc-actions">
+<a class="hc-btn" href="#research">Explore research <span aria-hidden="true">↓</span></a>
+<a class="hc-textlink" href="https://www.dropbox.com/s/ej31jr1ilo6gv2x/CV.doc?dl=1">Download CV <span aria-hidden="true">↗</span></a>
 </div>
 </div>
 <figure class="hc-hero__art">
@@ -67,7 +67,7 @@ redirect_from:
 </div>
 </section>
 
-<section class="hc-areas">
+<section class="hc-areas" id="research">
 <div class="hc-wrap">
 <p class="eyebrow">Research</p>
 <h2 class="hc-h2">Areas of work</h2>
