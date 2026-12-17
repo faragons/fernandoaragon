@@ -38,6 +38,7 @@ redirect_from:
 <p class="eyebrow eyebrow--red">About</p>
 <h2 class="hc-h2">Fernando M. Aragon</h2>
 <p>I am a Professor of Economics at Simon Fraser University (Canada). I received my PhD from the London School of Economics and joined the Department of Economics at SFU in 2010.</p>
+<p>I am grateful to live and work on the ancestral lands of the Coast Salish peoples.</p>
 <p><a href="https://scholar.google.ca/citations?user=PqTDOgUAAAAJ&amp;hl=en">Google Scholar profile →</a></p>
 {% if s and s.citations %}
 <div class="cites hc-about__cites" aria-label="Google Scholar citation metrics">
