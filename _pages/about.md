@@ -75,30 +75,34 @@ redirect_from:
 <p class="eyebrow">Research</p>
 <h2 class="hc-h2">Areas of work</h2>
 <div class="areas">
-<div class="area">
+<a class="area" href="{{ site.baseurl }}/research/#topic-resources">
 <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 34 L15 14 L21 22 L27 12 L37 34 Z"/><path d="M17 34 V27 H23 V34"/><path d="M27 12 L29 8"/></svg>
 <span class="area__n">01</span>
 <h3 class="area__title">Natural resources &amp; local development</h3>
 <p class="area__text">The role of natural resources and institutions in local development.</p>
-</div>
-<div class="area">
+<span class="area__go">See papers →</span>
+</a>
+<a class="area" href="{{ site.baseurl }}/research/#topic-indigenous">
 <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="20" cy="20" r="15"/><path d="M5 20 H35"/><path d="M20 5 C13 12 13 28 20 35 C27 28 27 12 20 5"/></svg>
 <span class="area__n">02</span>
 <h3 class="area__title">Indigenous economies</h3>
 <p class="area__text">Economic issues of Indigenous economies and communities.</p>
-</div>
-<div class="area">
+<span class="area__go">See papers →</span>
+</a>
+<a class="area" href="{{ site.baseurl }}/research/#topic-environment">
 <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 35 V22 L12 26 V22 L20 26 V14 H26 V35 Z"/><path d="M23 10 C23 7 27 7 27 4"/><path d="M31 11 C31 8 35 8 35 5"/><path d="M10 31 H14 M17 31 H21"/></svg>
 <span class="area__n">03</span>
 <h3 class="area__title">Pollution</h3>
 <p class="area__text">The economic effects of pollution.</p>
-</div>
-<div class="area">
+<span class="area__go">See papers →</span>
+</a>
+<a class="area" href="{{ site.baseurl }}/research/#topic-agriculture">
 <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="12" r="5"/><path d="M13 3 V5 M4 12 H6 M20 12 H22 M6.6 5.6 L8 7 M19.4 5.6 L18 7"/><path d="M4 35 H36"/><path d="M27 35 V22"/><path d="M27 27 C22 27 20 23 20 20 C24 20 27 22 27 27"/><path d="M27 24 C27 19 30 16 35 16 C35 20 32 24 27 24"/></svg>
 <span class="area__n">04</span>
 <h3 class="area__title">Climate and agriculture</h3>
 <p class="area__text">How rural households in less developed countries adapt to climate change, and how productive their farms are.</p>
-</div>
+<span class="area__go">See papers →</span>
+</a>
 </div>
 </div>
 </section>

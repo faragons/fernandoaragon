@@ -330,3 +330,10 @@ h2#projects, h2#publications { margin-top: 3rem; }
 .pubs--compact li { grid-template-columns: 1fr; }
 .pubs--compact li > div { grid-column: 1 / -1; }
 .rq-note { font-size: 0.9rem; color: var(--global-text-color-light); }
+
+/* Home: clickable area cards */
+a.area { display: block; color: inherit; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+a.area:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(31,61,53,.12); }
+a.area:hover .area__title { color: var(--cedar-accent); }
+.area__go { display: inline-block; margin-top: 0.9rem; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cedar-accent); }
+.rq-sub[id] { scroll-margin-top: 90px; }
