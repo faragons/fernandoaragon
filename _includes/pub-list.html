@@ -6,6 +6,7 @@
       <span class="pubs__title">{{ p.title }}</span>
       <span class="pubs__meta"><span class="pubs__venue">{{ p.venue }}</span>{% if p.details %}, {{ p.details }}{% endif %}{% if p.with %} (with {{ p.with }}){% endif %}</span>
       {% if p.links %}<span class="pubs__links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span>{% endif %}
+      {% if p.summary %}<details class="pubs__sum"><summary>Summary</summary><p>{{ p.summary }}</p></details>{% endif %}
     </div>
   </li>
 {%- endfor -%}

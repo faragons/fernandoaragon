@@ -5,6 +5,7 @@
 journal:
   - n: 22
     title: "Electronic voting and invalid votes: evidence from a natural experiment in Peru"
+    summary: "When parts of Peru switched from paper ballots to electronic voting, the share of spoiled (invalid) ballots fell by almost two-thirds. The drop came from fewer voter mistakes rather than less protest voting, and turnout and vote shares barely changed."
     venue: "Public Choice"
     details: "August 2025"
     with: "Alberto Chong and Angelo Cozzubo"
@@ -13,6 +14,7 @@ journal:
 
   - n: 21
     title: "Assessing misallocation in agriculture: plots vs farms"
+    summary: "Studies of whether land and inputs are poorly allocated across farms often use plot-level data. Using farm data from Uganda, we show that plot-level data greatly overstate the problem compared with whole-farm data, partly because plot-level measures are noisier."
     venue: "Food Policy"
     details: "vol. 128, October 2024"
     with: "Juan Pablo Rud and Diego Restuccia"
@@ -22,6 +24,7 @@ journal:
 
   - n: 20
     title: "COVID-19 and economic preferences: evidence from a panel of cab drivers"
+    summary: "We surveyed taxi drivers in Lima before COVID-19 and again about a year into the pandemic. Afterwards they were more willing to take risks and more patient: older drivers became more risk-taking, younger ones more patient."
     venue: "Journal of Behavioral and Experimental Economics"
     details: "vol. 112, 102257, October 2024"
     with: "Noelia Bernal, Mariano Bosch and Oswaldo Molina"
@@ -31,6 +34,7 @@ journal:
 
   - n: 19
     title: "Job displacement costs of phasing out coal"
+    summary: "What does phasing out coal cost the miners who lose their jobs? Using the collapse of the UK coal industry, we find displaced miners' earnings fell by 80 to 90% a year after job loss and stayed depressed fifteen years later, a total loss of four to six times their earlier annual pay."
     venue: "Journal of Public Economics"
     details: "vol. 236, August 2024"
     with: "Michael Simmons, Gerhard Toews, and Juan Pablo Rud"
@@ -39,6 +43,7 @@ journal:
 
   - n: 18
     title: "The long-term impact of a resource-based fiscal windfall: evidence from the Peruvian canon"
+    summary: "Peru's canon sends part of mining tax revenue to local municipalities. Over the long run these windfalls greatly expanded municipal budgets, staff and equipment, but we find no clear improvement in access to public services, poverty or inequality."
     venue: "Resources Policy"
     details: "87 part A, 2023"
     with: "Hernan Winkler"
@@ -48,6 +53,7 @@ journal:
 
   - n: 17
     title: "The persistent effects of COVID-19 on labor outcomes: evidence from Peru"
+    summary: "Using monthly labour data from Lima, we follow workers from 2019 to mid-2021. The pandemic's first hit to work was dramatic; it eased over time but did not go away, and by mid-2021 hours worked and labour income were still almost 20% lower."
     venue: "Applied Economics Letters"
     details: "30:8, pp. 1065-1076, 2023"
     with: "Minoru Higa and Carlos Ospino"
@@ -58,6 +64,7 @@ journal:
 
   - n: 16
     title: "Are small farms really more productive than large farms?"
+    summary: "Small farms often produce more per hectare, which is usually read as small farms being more productive. With data from Uganda, and similar results for Peru, Tanzania and Bangladesh, we show that output per hectare is misleading: once market distortions and returns to scale are considered, larger farms turn out to be more productive."
     venue: "Food Policy"
     details: "106, 2022"
     with: "Juan Pablo Rud and Diego Restuccia"
@@ -66,6 +73,7 @@ journal:
 
   - n: 15
     title: "Custom Elections and Local Policies: the Case of Canada's First Nations"
+    summary: "Many First Nations in Canada have replaced Indian Act election rules with community-designed codes, for example with longer terms and appeal bodies. Bands with custom codes pay their chiefs less, spend more on education and training, and have better waste-water services, consistent with more accountability and less short-term thinking."
     venue: "AEA Papers & Proceedings"
     details: "111, pp. 238-42, 2021"
     with: "Anke Kessler"
@@ -76,6 +84,7 @@ journal:
 
   - n: 14
     title: "Climate Change and Agriculture: Farmer Responses to Extreme Heat"
+    summary: "How do subsistence farmers in Peru cope with extreme heat? Hot spells lower farm productivity, and farmers respond by planting more land and changing their crop mix to protect their harvest. Ignoring these responses misstates the likely costs of climate change."
     venue: "American Economic Journal: Economic Policy"
     details: "13(1) pp. 1-35, 2021"
     with: "Juan Pablo Rud and Francisco Oteiza"
@@ -86,6 +95,7 @@ journal:
 
   - n: 13
     title: "National or sub-national parties: Does party geographic scope matter?"
+    summary: "In much of Latin America, local elections are increasingly won by regional or local parties rather than national ones. Comparing Peruvian towns where each kind of party narrowly won, we find a party's geographic reach makes little difference to local policy outcomes."
     venue: "Journal of Development Economics"
     details: "146, 2020"
     with: "Ricardo Pique and Alexey Makarin"
@@ -94,6 +104,7 @@ journal:
 
   - n: 12
     title: "Credit lines in microcredit: Short-term evidence from a randomized controlled trial in India"
+    summary: "We tested a more flexible microloan with street vendors in India: a credit line they could draw on and repay as needed, instead of a fixed loan. Vendors with the credit line earned about 7% more in gross profits, rising to about 15% after 18 weeks, partly by switching to more profitable goods."
     venue: "Journal of Development Economics"
     details: "146, 2020"
     with: "Alex Karaivanov and Karuna Krishnaswamy"
@@ -104,6 +115,7 @@ journal:
 
   - n: 11
     title: "Property rights and risk aversion: Evidence from a titling program"
+    summary: "Wars and disasters are known to change how people feel about risk. We show that a public policy can too: Peru's large property-titling program made households less risk averse, an effect that was sizable, lasting and linked to more secure tenure."
     venue: "World Development"
     details: "134, 2020"
     with: "Oswaldo Molina and Ingo Leon-Outes"
@@ -113,6 +125,7 @@ journal:
 
   - n: 10
     title: "Better the Devil You Know? Re-elected Politicians and Policy Outcomes Under no Term Limits"
+    summary: "Do re-elected mayors govern better? In Peruvian municipalities without term limits, having a re-elected mayor makes little difference to policy outcomes, mainly because new mayors learn the job quickly. This weakens the argument that term limits waste experienced politicians."
     venue: "Public Choice"
     details: "182, issue 1-2, pp 1–16, 2020"
     with: "Ricardo Pique"
@@ -123,6 +136,7 @@ journal:
 
   - n: 9
     title: "Property rights on First Nations’ reserve land"
+    summary: "Some First Nations reserves use land regimes that give individuals secure, transferable rights to reserve land. These are linked to more home ownership, better housing and more band spending, but not to higher Aboriginal household income or employment; instead they bring in more non-Aboriginal residents."
     venue: "Canadian Journal of Economics"
     details: "53 (2), pp. 460-495, 2020"
     with: "Anke Kessler"
@@ -131,6 +145,7 @@ journal:
 
   - n: 8
     title: "Resource shocks, employment, and gender: evidence from the collapse of the UK coal industry"
+    summary: "When UK coal mines closed, the effects on local jobs differed by gender: men gained jobs in manufacturing and services while women lost them, and population and wages fell. These effects lasted more than 20 years."
     venue: "Labour Economics"
     details: "52, pp. 54-67, 2018"
     with: "Juan Pablo Rud and Gerhard Toews"
@@ -139,6 +154,7 @@ journal:
 
   - n: 7
     title: "Particulate matter and labor supply: the role of caregiving and non-linearities"
+    summary: "How does air pollution affect work? In Lima, moderate levels of fine particle pollution reduce hours worked, mainly in households with young children or elderly relatives, likely because people stay home to care for them. At the highest pollution levels, all households work less."
     venue: "Journal of Environmental Economics and Management"
     details: "86, pp. 295-330, 2017"
     with: "Juan Jose Miranda and Paulina Oliva"
@@ -147,6 +163,7 @@ journal:
 
   - n: 6
     title: "Polluting Industries and Agricultural Productivity: Evidence from Mining in Ghana"
+    summary: "Do polluting industries hurt nearby farmers? Around large gold mines in Ghana, agricultural productivity fell by almost 40%, alongside more air pollution and rural poverty: a hidden cost of mining for farming communities."
     venue: "Economic Journal"
     details: "126 (597), pp. 1980-2011, 2016"
     with: "Juan Pablo Rud"
@@ -156,6 +173,7 @@ journal:
 
   - n: 5
     title: "Do better property rights improve local income?: Evidence from First Nations‘ treaties"
+    summary: "Modern treaties clarify who owns land and resources near First Nations communities in Canada. They raised real household incomes, mainly through employment, with similar gains in nearby communities off reserve, suggesting better property rights can lift the whole local economy."
     venue: "Journal of Development Economics"
     details: "116, pp. 43-56, 2015"
     links:
@@ -165,6 +183,7 @@ journal:
 
   - n: 4
     title: "Why do Parties Use Primaries?: Political Selection vs. Candidate Incentives?"
+    summary: "Why do parties choose candidates through primaries? Using Latin American presidential primaries, the evidence points mainly to stronger competition and incentives among candidates, rather than to picking better candidates."
     venue: "Public Choice"
     details: "160(1), 2014"
     links:
@@ -173,6 +192,7 @@ journal:
 
   - n: 3
     title: "Natural Resources and Local Communities: Evidence from a Peruvian Gold Mine"
+    summary: "Yanacocha, a large gold mine in Cajamarca in northern Peru, raised real incomes of nearby households as it bought more local goods and services. The gains reached unskilled workers outside mining but were limited to the mine's supply area, showing that mines linked to local suppliers can benefit local economies."
     venue: "American Economic Journal: Economic Policy"
     details: "5(2), May 2013"
     with: "Juan Pablo Rud"
@@ -182,6 +202,7 @@ journal:
 
   - n: 2
     title: "Local Spending, Transfers and Costly Tax Collection"
+    summary: "Why do grants from central government raise local spending more than an equal rise in local income (the flypaper effect)? In Peruvian municipalities, grants boost spending more where local taxes are costly to collect, suggesting costly tax collection is part of the answer."
     venue: "National Tax Journal"
     details: "66(2), 343-370, June 2013"
     links:
@@ -190,6 +211,7 @@ journal:
 
   - n: 1
     title: "Candidate Nomination Procedures and Quality of Government"
+    summary: "Do party primaries lead to better government? Across Latin American countries, the quality of government is higher under presidents nominated in primaries, mostly because primaries increase competition and candidates' incentives before the election."
     venue: "B.E. Journal of Economic Analysis and Policy (contributions)"
     details: "13(2), 783-810, 2013"
     links:
@@ -198,6 +220,7 @@ journal:
 other:
   - n: 2
     title: "The Local Economic Impacts of Resource Abundance: What Have We Learned?"
+    summary: "A review of what research has learned about how mining and other resource booms affect local communities, beyond the national resource curse. Market links and local spillovers matter, and the chapter discusses fiscal decentralization and open questions."
     venue: "Chapter 2 in “Socioeconomic Impact of Mining on Local Communities in Africa”"
     details: "World Bank Group, Report No. ACS14621, June 2015"
     with: "Punam Chuhan-Pole and Bryan C. Land"
@@ -208,6 +231,7 @@ other:
 
   - n: 1
     title: "Local Governments’ Technical Capacity and Performance: Evidence from Peruvian Municipalities"
+    summary: "When Peruvian municipalities received a large windfall of central transfers, many could not spend it in the short run, mainly for lack of project management and administrative skills; mayors' experience also mattered. The results offer lessons for training programs."
     venue: "Perspectivas"
     details: "7(1) pp. 89-113, Bogota: Andean Development Corporation (CAF), 2009"
     with: "Carlos Casas"

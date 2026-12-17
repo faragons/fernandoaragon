@@ -211,3 +211,20 @@ html[data-theme="dark"] .hc-about__portrait img { filter: brightness(0.9); }
   box-sizing: border-box;
 }
 @media (max-width: 600px) { #main > article.page:first-child { padding: 1rem 1.25rem 0; } }
+
+/* Publications: plain-English summary that opens on click */
+.pubs__sum { margin: 0.35em 0 0; font-size: 0.93em; }
+.pubs__sum summary {
+  display: inline-flex; align-items: center; gap: 0.35em; min-height: 32px;
+  cursor: pointer; list-style: none; color: var(--cedar-sea);
+  font-size: 0.86em; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+}
+.pubs__sum summary::-webkit-details-marker { display: none; }
+.pubs__sum summary::before { content: "+"; font-size: 1.15em; line-height: 1; width: 0.8em; }
+.pubs__sum[open] summary::before { content: "\2013"; }
+.pubs__sum summary:hover { color: var(--cedar-accent); }
+.pubs__sum p {
+  margin: 0.3em 0 0.4em; padding: 0.7em 0.9em; max-width: 44em;
+  background: var(--formal-panel); border-left: 3px solid var(--global-base-color);
+  color: var(--global-text-color); line-height: 1.55;
+}
