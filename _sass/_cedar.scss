@@ -160,7 +160,10 @@ html[data-theme="dark"] .hc-hero__art img { filter: brightness(0.85) saturate(0.
 .hc-about__grid { display: flex; flex-wrap: wrap; gap: 3rem; align-items: flex-start; }
 .hc-about__text { flex: 999 1 28rem; min-width: 0; }
 .hc-about__text p { max-width: 36em; }
-.hc-about__cites { flex: 1 1 20rem; margin: 0; }
+.hc-about__cites { margin: 2rem 0 0; max-width: 32rem; }
+.hc-about__portrait { flex: 0 1 300px; margin: 0; }
+.hc-about__portrait img { display: block; width: 100%; height: auto; border-radius: 4px; border-bottom: 6px solid var(--cedar-adobe); }
+html[data-theme="dark"] .hc-about__portrait img { filter: brightness(0.9); }
 
 /* Areas of work */
 .hc-areas { background: var(--formal-panel); padding: 4.5rem 0 7rem; }

@@ -31,12 +31,14 @@ redirect_from:
 
 <section class="hc-about">
 <div class="hc-wrap hc-about__grid">
+<figure class="hc-about__portrait">
+<img src="{{ site.baseurl }}/images/cedar/portrait-bw.jpg" alt="Portrait of Fernando M. Aragon" width="600" height="800">
+</figure>
 <div class="hc-about__text">
 <p class="eyebrow eyebrow--red">About</p>
-<h2 class="hc-h2">From the north coast of Peru to the Salish Sea</h2>
+<h2 class="hc-h2">Fernando M. Aragon</h2>
 <p>I am a Professor of Economics at Simon Fraser University (Canada). I received my PhD from the London School of Economics and joined the Department of Economics at SFU in 2010.</p>
 <p><a href="https://scholar.google.ca/citations?user=PqTDOgUAAAAJ&amp;hl=en">Google Scholar profile →</a></p>
-</div>
 {% if s and s.citations %}
 <div class="cites hc-about__cites" aria-label="Google Scholar citation metrics">
 <p class="cites__title">Google Scholar citations</p>
@@ -60,6 +62,7 @@ redirect_from:
 <p class="cites__note">Source: <a href="https://scholar.google.ca/citations?user=PqTDOgUAAAAJ&amp;hl=en">Google Scholar</a>. Updated {{ s.updated | date: "%B %-d, %Y" }}.</p>
 </div>
 {% endif %}
+</div>
 </div>
 </section>
 
