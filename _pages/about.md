@@ -22,7 +22,7 @@ redirect_from:
 </div>
 </div>
 <figure class="hc-hero__art">
-<img src="{{ site.baseurl }}/images/cedar/hero-crop.svg" alt="Illustration of coastal mountains and a cedar forest by the Pacific, with a fisher on a reed boat from Huanchaco">
+<img src="{{ site.baseurl }}/images/cedar/hero-vancouver.jpg" alt="View from the North Shore over cedar and fir trees to Stanley Park, downtown Vancouver and the Salish Sea" width="1264" height="843">
 </figure>
 </div>
 </section>
