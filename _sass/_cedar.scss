@@ -163,7 +163,7 @@ html[data-theme="dark"] .hc-hero__art img { filter: brightness(0.85) saturate(0.
 .hc-about__cites { flex: 1 1 20rem; margin: 0; }
 
 /* Areas of work */
-.hc-areas { background: var(--formal-panel); padding: 4.5rem 0 5rem; }
+.hc-areas { background: var(--formal-panel); padding: 4.5rem 0 7rem; }
 .hc-areas .areas { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 0; }
 .hc-areas .area { background: var(--global-bg-color); padding: 1.6rem; }
 .area h3.area__title { font-family: $cedar-sans; font-size: 1.12rem; letter-spacing: 0; margin: 0.25em 0 0; }
@@ -172,7 +172,7 @@ html[data-theme="dark"] .hc-hero__art img { filter: brightness(0.85) saturate(0.
 /* Contact, on the forest green that runs into the footer */
 .hc-contact {
   position: relative;
-  margin-top: 64px;
+  margin-top: 0;
   padding: 3rem 0 1rem;
   color: var(--cedar-footer-text);
   background-color: var(--global-footer-bg-color);
@@ -193,4 +193,5 @@ html[data-theme="dark"] .hc-hero__art img { filter: brightness(0.85) saturate(0.
 .hc-contact__grid > div { flex: 1 1 18rem; }
 .hc-contact__title { font-family: $cedar-serif; font-weight: 400; font-size: 2rem; color: var(--cedar-footer-text); margin: 0 0 0.5em; }
 .home-cedar ~ .page__footer { margin-top: 0; }
+.home-cedar ~ .page__footer footer { max-width: 1200px; padding: 1rem 2rem 1.5rem; box-sizing: border-box; }
 .home-cedar ~ .page__footer::before { display: none; }
