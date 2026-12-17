@@ -169,7 +169,7 @@ html[data-theme="dark"] .hc-about__portrait img { filter: brightness(0.9); }
 
 /* Areas of work */
 .hc-areas { background: var(--formal-panel); padding: 4.5rem 0 7rem; }
-.hc-areas .areas { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 0; }
+.hc-areas .areas { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem; margin: 1.5rem 0 0; }
 .hc-areas .area { background: var(--cedar-card); padding: 1.6rem; }
 .area h3.area__title { font-family: $cedar-sans; font-size: 1.12rem; letter-spacing: 0; margin: 0.25em 0 0; }
 .area__text { margin: 0.45em 0 0; font-size: 0.95rem; color: var(--global-text-color-light); }
