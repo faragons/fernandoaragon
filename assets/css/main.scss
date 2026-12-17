@@ -41,5 +41,6 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands",
 
-    "formal"
+    "formal"{% if site.site_theme == "cedar" %},
+    "cedar"{% endif %}
 ;

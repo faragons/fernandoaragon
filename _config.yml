@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "formal"
+site_theme               : "cedar"  # "cedar" (forest + Trujillo) or "formal" (previous look)
 title                    : "Fernando M. Aragon"
 title_separator          : "-"
 name                     : &name "Fernando M. Aragon"

@@ -1,0 +1,30 @@
+/* ==========================================================================
+    CEDAR THEME - DARK VERSION
+    Forest at night: deep green ground, sea-glass links, warm clay accents.
+    ========================================================================== */
+html[data-theme="dark"] {
+    --global-base-color                 : #A9CBBE;
+    --global-bg-color                   : #131C18;
+    --global-footer-bg-color            : #0E1512;
+    --global-border-color               : #26342E;
+    --global-dark-border-color          : #34453D;
+    --global-code-background-color      : #1A2621;
+    --global-code-text-color            : #E9E4D8;
+    --global-fig-caption-color          : #A9B3AC;
+    --global-link-color                 : #8FC1CF;
+    --global-link-color-hover           : #E8A585;
+    --global-link-color-visited         : #8FC1CF;
+    --global-masthead-link-color        : #E9E4D8;
+    --global-masthead-link-color-hover  : #E8A585;
+    --global-text-color                 : #E9E4D8;
+    --global-text-color-light           : #A9B3AC;
+    --global-thead-color                : #1A2621;
+    --formal-accent                     : #E8A585;
+    --formal-panel                      : #1A2621;
+    --cedar-accent                      : #E8A585;
+    --cedar-adobe                       : #5C4B35;
+    --cedar-sea                         : #8FC1CF;
+    --cedar-moss                        : #9FB09A;
+    --cedar-card                        : #1A2621;
+    --cedar-footer-text                 : #E9E4D8;
+}
