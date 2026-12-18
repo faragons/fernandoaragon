@@ -361,3 +361,8 @@ a.area:hover .area__title { color: var(--cedar-accent); }
 
 /* Indigenous place and nation names: font with full diacritic coverage */
 .nm { font-family: "Noto Sans", "Instrument Sans", sans-serif; }
+
+/* Home: questions inside area cards */
+.area__qs { list-style: none; margin: 0.7rem 0 0; padding: 0; }
+.area__qs li { position: relative; margin: 0 0 0.45rem; padding-left: 1.2rem; font-family: $cedar-serif; font-size: 1.02rem; line-height: 1.35; color: var(--global-text-color); }
+.area__qs li::before { content: "?"; position: absolute; left: 0; top: 0; font-style: italic; font-weight: 600; color: var(--cedar-accent); }
