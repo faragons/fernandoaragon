@@ -358,3 +358,6 @@ a.area:hover .area__title { color: var(--cedar-accent); }
 .cv-plain li { margin: 0 0 0.6em; }
 .cv-foot { margin-top: 2.5rem !important; padding-top: 1rem; border-top: 1px solid var(--global-border-color); font-size: 0.85rem; color: var(--global-text-color-light); }
 @media (max-width: 600px) { .cv-list { grid-template-columns: 1fr; gap: 0 0; } .cv-list dd { margin-bottom: 0.6rem; } }
+
+/* Indigenous place and nation names: font with full diacritic coverage */
+.nm { font-family: "Noto Sans", "Instrument Sans", sans-serif; }
