@@ -37,6 +37,7 @@ redirect_from:
 <h2>Editorial service</h2>
 <dl class="cv-list">
   <dt>2025–</dt><dd>Associate Editor, <em>Journal of Development Economics</em></dd>
+  <dt>2021–2025</dt><dd>Editorial Board member, <em>Land Economics</em></dd>
   <dt>2017–2018</dt><dd>Associate Editor, <em>Resources Policy</em></dd>
 </dl>
 </section>
