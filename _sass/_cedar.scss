@@ -365,4 +365,4 @@ a.area:hover .area__title { color: var(--cedar-accent); }
 /* Home: questions inside area cards */
 .area__qs { list-style: none; margin: 0.7rem 0 0; padding: 0; }
 .area__qs li { position: relative; margin: 0 0 0.45rem; padding-left: 1.2rem; font-family: $cedar-serif; font-size: 1.02rem; line-height: 1.35; color: var(--global-text-color); }
-.area__qs li::before { content: "?"; position: absolute; left: 0; top: 0; font-style: italic; font-weight: 600; color: var(--cedar-accent); }
+.area__qs li::before { content: ""; position: absolute; left: 0.15rem; top: 0.55em; width: 0.4rem; height: 0.4rem; background: var(--cedar-accent); transform: rotate(45deg); }
